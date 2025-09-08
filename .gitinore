@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# 虛擬環境
+.venv/
+
+# SQLite 資料庫
+*.db
+
+# 系統檔
+.DS_Store
+Thumbs.db
